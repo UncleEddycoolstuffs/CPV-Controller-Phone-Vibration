@@ -25,9 +25,10 @@ page:
 
 | File | What it is |
 |---|---|
-| `CPV-v1.1.1-complete.zip` | **Complete — app + mod** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
+| `CPV-v1.2.0-complete.zip` | **Complete — app + mod + Camera Shake** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
 | `CPV-v1.1.1.apk` | **App only** — the Android companion app |
 | `CPV-v1.1.1-import.zip` | **Mod only** — ready to import into Zomdroid |
+| `UECS-Camera-Shake-v1.7-import.zip` | **Camera Shake only** — complementary mod: the camera shakes together with the vibration |
 
 > **Requirements:** Project Zomboid Build 42 (42 / 42.20 / 42.23 builds
 > included), the **ZombieBuddy** framework enabled, and an Android phone
@@ -53,6 +54,22 @@ page:
 
 The app and the mod follow your system/game language: **Português** when
 the device/game is in Portuguese, **English** otherwise.
+
+
+## Camera Shake (complementary mod)
+
+**UECS - Camera Shake v1.7** is CPV's complementary mod: the isometric
+camera shakes together with the vibration — a tiny millimetre micro-shake
+pulsing back and forth on light actions, growing with vibration strength;
+a long vibration shakes long. Panic trembles, near-death trembles.
+
+Enable **ZombieBuddy + CPV + UECS - Camera Shake** and open the CPV app:
+phone/controller and camera pulse together. Options live in
+pause > Options > Mods > UECS - Camera Vibration Control — global
+intensity 0–100 (default 50), frequency, duration and on/off per case,
+applied live. Without CPV the camera still shakes on hit/hurt, panic
+and near-death. It is included in the complete package and also
+available separately above.
 
 ## Options
 
@@ -168,9 +185,10 @@ do GitHub:
 
 | Arquivo | O que é |
 |---|---|
-| `CPV-v1.1.1-complete.zip` | **Completo — app + mod** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
+| `CPV-v1.2.0-complete.zip` | **Completo — app + mod + Camera Shake** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
 | `CPV-v1.1.1.apk` | **Só o app** — o aplicativo Android companheiro |
 | `CPV-v1.1.1-import.zip` | **Só o mod** — pronto para importar no Zomdroid |
+| `UECS-Camera-Shake-v1.7-import.zip` | **Só o Camera Shake** — mod complementar: a câmera treme junto com a vibração |
 
 > **Requisitos:** Project Zomboid Build 42 (builds 42 / 42.20 / 42.23
 > incluídas), o framework **ZombieBuddy** ativado e um celular Android
@@ -285,3 +303,17 @@ O CPV exige o framework de terceiros **ZombieBuddy** em tempo de execução
 (não incluído, sem afiliação). Project Zomboid é marca da The Indie Stone;
 este é um projeto de fã não oficial, sem afiliação nem endosso da The
 Indie Stone.
+
+### Camera Shake (mod complementar)
+
+O **UECS - Camera Shake v1.7** é o mod complementar do CPV: a câmera
+isométrica treme junto com a vibração — micro tremidinha de milímetros
+pulsando vai e volta nas ações leves, crescendo com a força; vibração
+comprida treme comprido. Pânico treme, quase morte treme.
+
+Ative **ZombieBuddy + CPV + UECS - Camera Shake** e abra o app CPV:
+celular/controle e câmera pulsam juntos. Opções em
+pause > Opções > Mods > UECS - Camera Vibration Control — intensidade
+global 0–100 (padrão 50), frequência, duração e liga/desliga por caso,
+mudando na hora. Sem o CPV, a câmera ainda treme ao bater/apanhar, no
+pânico e quase morte. Vai no pacote completo e também separado acima.
