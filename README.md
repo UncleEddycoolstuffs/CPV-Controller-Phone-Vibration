@@ -25,10 +25,10 @@ page:
 
 | File | What it is |
 |---|---|
-| `CPV-v1.2.0-complete.zip` | **Complete — app + mod + Camera Shake** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
+| `CPV-v1.2.1-complete.zip` | **Complete — app + mod + Camera Shake** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
 | `CPV-v1.1.1.apk` | **App only** — the Android companion app |
-| `CPV-v1.1.1-import.zip` | **Mod only** — ready to import into Zomdroid |
-| `UECS-Camera-Shake-v1.7-import.zip` | **Camera Shake only** — complementary mod: the camera shakes together with the vibration |
+| `CPV-v1.1.2-import.zip` | **Mod only** — ready to import into Zomdroid |
+| `UECS-Camera-Shake-v1.7.1-import.zip` | **Camera Shake only** — complementary mod: the camera shakes together with the vibration |
 
 > **Requirements:** Project Zomboid Build 42 (42 / 42.20 / 42.23 builds
 > included), the **ZombieBuddy** framework enabled, and an Android phone
@@ -58,7 +58,7 @@ the device/game is in Portuguese, **English** otherwise.
 
 ## Camera Shake (complementary mod)
 
-**UECS - Camera Shake v1.7** is CPV's complementary mod: the isometric
+**UECS - Camera Shake v1.7.1** is CPV's complementary mod: the isometric
 camera shakes together with the vibration — a tiny millimetre micro-shake
 pulsing back and forth on light actions, growing with vibration strength;
 a long vibration shakes long. Panic trembles, near-death trembles.
@@ -71,17 +71,65 @@ applied live. Without CPV the camera still shakes on hit/hurt, panic
 and near-death. It is included in the complete package and also
 available separately above.
 
-## Options
+## Options — every adjustment, audited in the code
 
-In game: **Options → Mods → CPV**
+### CPV mod (in game: Options → Mods → CPV)
 
-- **Enable vibration** — master on/off switch.
-- **Global maximum intensity** — a ceiling for every vibration. Even the
-  strongest event never vibrates harder than the level you set. Lower it
-  for a subtle feel, raise it for full impact.
-- **Warn if the app does not answer** — toggle the startup popup.
-- **Test pulse on entering the world** — on/off.
-- **A toggle for every event** — turn off anything you don't want to feel.
+| Option | Default | What it does |
+|---|---|---|
+| Enable vibration | on | Master switch: off = no pulse is sent at all |
+| Global maximum intensity | 100 (0–100, step 5) | Ceiling for **every** vibration: even the strongest event (bite, death) never exceeds it. 0 = silent. Lower for subtle, raise for full impact |
+| Warn if the app does not answer | on | Startup popup with the download link if the app stays silent for 10 s; when it answers you get “CPV: vibration OK” instead |
+| Test pulse on entering the world | on | One double pulse on spawn so you feel it is alive |
+
+**43 per-event toggles** (all on by default — turn off anything you don't
+want to feel; phone and controller behave identically):
+
+- *Survival (13):* taking damage · bitten · death (final strong vibration)
+  · low-health heartbeat · panic heartbeat · overloaded effort · new
+  moodle · grabbed by a zombie · extreme hunger/thirst · fever/sickness
+  · cold/heat · rain · thunderstorm
+- *Combat (9):* hit/shove a zombie · shove/melee swing · stomp/solid hit
+  · kill a zombie · gunshot · distant gunshot · gun jammed · empty-gun
+  click · explosion
+- *World (16):* open/close door, gate or window · forcing a door/window
+  · removing a barricade · house alarm · climb fence/window · fall/
+  knockdown · swimming · foraging find · fishing · digging/sawing ·
+  chop/bash/hammer · action finished · skill level up · item breaks ·
+  item wearing down · generator nearby
+- *Vehicles (5):* car door & engine start · car crash · pushing a car ·
+  flat tire · engine failing
+
+### Camera Shake mod (pause → Options → Mods → UECS - Camera Vibration Control)
+
+25 options, all applied **live** from the pause menu — no restart, no new
+save. (The Sandbox page is only a fallback if ModOptions is unavailable.)
+
+| Option | Default | What it does |
+|---|---|---|
+| Enable camera shake | on | Master switch for all shaking |
+| GLOBAL shake intensity | 50 (0–100, step 5) | Scales **every** shake at once. 0 = off; 50 = millimetre micro-shake on light actions, growing with CPV pulse strength (bite/death bigger); 100 = ceiling, still nothing absurd |
+| Micro shake frequency | 10 Hz (4–24, step 1) | Oscillations per second, pulsing back and forth. Lower = slower/softer. Also guides the CPV pulse pattern sent on hit/hurt |
+| Base shake duration | 220 ms (80–600, step 20) | Base length for hit (capped 220 ms) / hurt (260–420 ms). CPV-followed shakes use the vibration's own duration: long vibration shakes long |
+| Camera follows CPV vibration | on | Every CPV pulse shakes the camera with the same duration, pattern and relative strength — camera + phone/controller together |
+| Shake when hitting / when hurt | on / on | Own hit/hurt shake (works even without CPV) |
+| Tremble in panic | on | Pulsing micro-tremble while panic moodle ≥ 2, faster as panic rises |
+| Tremble when near death | on | Health < 30 pulses; below 15, stronger and longer |
+| Vibrate phone/controller via CPV | on | Hit/hurt/death also send a CPV pulse (needs CPV mod + app open) |
+| CPV vibration intensity | 20 (0–100, step 5) | Strength of that hit/hurt pulse sent to CPV |
+| Test shake on entering the game | on | One micro-shake 2 s after entering, to check it works |
+| 13 common-case toggles | all on | Kill · doors · pushing · chop/hammer/saw · action done/level up · item wear/break · forage/fishing · moodle/overload/fever · rain/thunder/cold-heat · vehicle/engine/alarm · gunshot/empty/jam · climb/fall/swim · explosion/generator — switch a case off and only panic/hurt/near-death keep shaking, if enabled |
+
+### Android app
+
+Main screen stays clean: **phone OR controller** (never both), green
+circle = on / gray = off, turn off, exit. The floating notification only
+ever shows **On/Off**. Under **Settings**: allow file access (bridge-file
+fallback), battery exemption (don't let Android kill it in background),
+start/stop vibration service, test pulses (weak / normal / strong+long /
+pulsing) on the active destination, choose/clear the bridge file, and a
+live status readout (listening, file access, pulse counters). Language
+follows the system: Português or English.
 
 ## Events
 
@@ -147,6 +195,15 @@ Produces the mod ZIPs and the APK in `releases/`. The APK is signed with a
 local debug keystore if present (set the `CPV_KEYSTORE` environment
 variable to use your own); never commit a keystore.
 
+## What's new in v1.2.1
+
+New Uncle Eddy thumbs-up logo on both mods' posters/icons (CPV mod
+v1.1.2 + Camera Shake v1.7.1, app unchanged v1.1.1), Camera Shake
+Sandbox fallback ranges/defaults aligned with the pause-menu options
+(frequency 4–24 Hz default 10, duration 80–600 ms default 220, CPV
+vibration intensity default 20), and this README now documents every
+option of both mods and the app.
+
 ## License & attribution
 
 MIT License — see [LICENSE](LICENSE). Copyright © 2026 Uncle Eddy Cool
@@ -185,10 +242,10 @@ do GitHub:
 
 | Arquivo | O que é |
 |---|---|
-| `CPV-v1.2.0-complete.zip` | **Completo — app + mod + Camera Shake** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
+| `CPV-v1.2.1-complete.zip` | **Completo — app + mod + Camera Shake** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
 | `CPV-v1.1.1.apk` | **Só o app** — o aplicativo Android companheiro |
-| `CPV-v1.1.1-import.zip` | **Só o mod** — pronto para importar no Zomdroid |
-| `UECS-Camera-Shake-v1.7-import.zip` | **Só o Camera Shake** — mod complementar: a câmera treme junto com a vibração |
+| `CPV-v1.1.2-import.zip` | **Só o mod** — pronto para importar no Zomdroid |
+| `UECS-Camera-Shake-v1.7.1-import.zip` | **Só o Camera Shake** — mod complementar: a câmera treme junto com a vibração |
 
 > **Requisitos:** Project Zomboid Build 42 (builds 42 / 42.20 / 42.23
 > incluídas), o framework **ZombieBuddy** ativado e um celular Android
@@ -215,17 +272,65 @@ do GitHub:
 O app e o mod seguem o idioma do aparelho/jogo: **português** quando o
 aparelho/jogo está em português, **inglês** nos demais casos.
 
-### Opções
+### Opções — todas as regulagens, conferidas no código
 
-No jogo: **Opções → Mods → CPV**
+#### Mod CPV (no jogo: Opções → Mods → CPV)
 
-- **Ativar vibração** — liga/desliga geral.
-- **Intensidade máxima global** — um teto para toda vibração. Nem o
-  evento mais forte vibra acima do nível que você definir. Baixe pra um
-  toque sutil, suba pro impacto total.
-- **Avisar se o app não responder** — liga/desliga o aviso inicial.
-- **Pulso de teste ao entrar no mundo** — liga/desliga.
-- **Liga/desliga de cada evento** — desligue o que você não quer sentir.
+| Opção | Padrão | O que faz |
+|---|---|---|
+| Ativar vibração | ligado | Liga/desliga geral: desligado = nenhum pulso é enviado |
+| Intensidade máxima global | 100 (0–100, passo 5) | Teto de **toda** vibração: nem o evento mais forte (mordida, morte) passa dele. 0 = silêncio. Baixe pra sutil, suba pro impacto total |
+| Avisar se o app não responder | ligado | Janelinha com link de download se o app ficar mudo por 10 s; se responder, aparece “CPV: vibração OK” |
+| Pulso de teste ao entrar no mundo | ligado | Um pulso duplo ao nascer, pra sentir que está vivo |
+
+**43 liga/desliga de evento** (todos ligados de fábrica — desligue o que
+não quer sentir; celular e controle iguais):
+
+- *Sobrevivência (13):* tomando dano · mordido · morte (última vibração
+  forte) · coração vida baixa · coração em pânico · esforço sobrecarregado
+  · moodle novo · agarrado por zumbi · fome/sede extrema · febre/doença
+  · frio/calor · chuva · trovão
+- *Combate (9):* acertar/empurrar zumbi · empurrão/corpo a corpo ·
+  pisada/golpe firme · matar zumbi · tiro · tiro distante · arma travada
+  · clique de arma vazia · explosão
+- *Mundo (16):* abrir/fechar porta, portão ou janela · forçar
+  porta/janela · tirar barricada · alarme de casa · escalar cerca/janela
+  · queda · nadando · forrageio · pescando · cavar/serrar ·
+  cortar/bater/pregar · ação concluída · subir de nível · item quebra ·
+  item desgastando · gerador por perto
+- *Veículos (5):* porta do carro e partida · batida · empurrar carro ·
+  pneu furado · motor falhando
+
+#### Mod Camera Shake (pause → Opções → Mods → UECS - Camera Vibration Control)
+
+25 opções, todas valendo **na hora** pelo menu de pause — sem reiniciar,
+sem save novo. (A página do Sandbox é só reserva se o ModOptions faltar.)
+
+| Opção | Padrão | O que faz |
+|---|---|---|
+| Ligar câmera tremendo | ligado | Liga/desliga geral da tremida |
+| Intensidade GLOBAL da tremida | 50 (0–100, passo 5) | Regula **todas** as tremidas de uma vez. 0 = desligado; 50 = micro tremidinha de milímetros nas ações leves, crescendo com a força do pulso CPV (mordida/morte maior); 100 = teto, sem exagero |
+| Frequência da micro tremida | 10 Hz (4–24, passo 1) | Oscilações por segundo, vai e volta pulsando. Menor = mais lento/suave. Também guia o padrão do pulso CPV ao bater/apanhar |
+| Duração base da tremida | 220 ms (80–600, passo 20) | Base pra bater (teto 220 ms) / apanhar (260–420 ms). Tremida que segue o CPV usa a duração da própria vibração: vibração comprida treme comprido |
+| Câmera segue a vibração do CPV | ligado | Todo pulso do CPV treme a câmera com mesma duração, padrão e força relativa — câmera + celular/controle juntos |
+| Tremer ao bater / ao apanhar | ligado / ligado | Tremida própria ao bater/apanhar (funciona mesmo sem CPV) |
+| Tremer em pânico | ligado | Micro tremida pulsando com pânico ≥ 2, acelerando conforme o pânico sobe |
+| Tremer quase morrendo | ligado | Saúde < 30 pulsa; abaixo de 15, mais forte e comprido |
+| Vibrar celular/controle via CPV | ligado | Bater/apanhar/morte também mandam pulso pro CPV (precisa do mod CPV + app aberto) |
+| Intensidade da vibração CPV | 20 (0–100, passo 5) | Força desse pulso de bater/apanhar enviado ao CPV |
+| Tremida de teste ao entrar | ligado | Uma micro tremida 2 s depois de entrar, pra conferir |
+| 13 liga/desliga de casos comuns | todos ligados | Matar · portas · empurrar · cortar/pregar/serrar · ação concluída/nível · item desgasta/quebra · forrageio/pesca · moodle/sobrecarga/febre · chuva/trovão/frio-calor · veículo/motor/alarme · tiro/vazia/travada · escalar/queda/nadar · explosão/gerador — desligue um caso e só pânico/apanhar/quase morte continuam tremendo, se ligados |
+
+#### App Android
+
+Tela principal limpa: **celular OU controle** (nunca os dois), círculo
+verde = ligado / cinza = desligado, desligar, sair. A notificação
+flutuante só mostra **Ligado/Desligado**. Em **Configurações**: permitir
+acesso aos arquivos (reserva do arquivo-ponte), liberar bateria (pro
+Android não matar em segundo plano), iniciar/parar o serviço, testes
+(fraca / normal / forte e longa / pulsando) no destino ligado,
+escolher/limpar o arquivo-ponte e status ao vivo (escutando, acesso,
+contadores de pulsos). Idioma pelo sistema: português ou inglês.
 
 ### Eventos
 
@@ -292,6 +397,15 @@ Gera os ZIPs do mod e o APK em `releases/`. O APK é assinado com uma
 keystore de debug local, se houver (use a variável de ambiente
 `CPV_KEYSTORE` pra usar a sua); nunca commite uma keystore.
 
+### Novidades da v1.2.1
+
+Logo novo do Uncle Eddy fazendo joinha nas capas/ícones dos dois mods
+(mod CPV v1.1.2 + Camera Shake v1.7.1, app continua v1.1.1), reserva do
+Sandbox do Camera Shake alinhada com as opções do pause (frequência
+4–24 Hz padrão 10, duração 80–600 ms padrão 220, intensidade da vibração
+CPV padrão 20) e este README agora documenta todas as opções dos dois
+mods e do app.
+
 ### Licença e crédito
 
 Licença MIT — veja [LICENSE](LICENSE). Copyright © 2026 Uncle Eddy Cool
@@ -306,7 +420,7 @@ Indie Stone.
 
 ### Camera Shake (mod complementar)
 
-O **UECS - Camera Shake v1.7** é o mod complementar do CPV: a câmera
+O **UECS - Camera Shake v1.7.1** é o mod complementar do CPV: a câmera
 isométrica treme junto com a vibração — micro tremidinha de milímetros
 pulsando vai e volta nas ações leves, crescendo com a força; vibração
 comprida treme comprido. Pânico treme, quase morte treme.
