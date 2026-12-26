@@ -18,15 +18,16 @@ use it, share it, build on it; just keep the attribution.
 
 ## Downloads
 
-You need **both parts**, from the GitHub Releases page:
+You need **both parts** — the app and the mod — from the GitHub Releases
+page:
 
 **https://github.com/UncleEddycoolstuffs/CPV-Controller-Phone-Vibration/releases**
 
 | File | What it is |
 |---|---|
-| `CPV-v1.1.1-import.zip` | The mod, ready to import into Zomdroid |
-| `CPV-v1.1.1-workshop.zip` | The mod, packaged for the Steam Workshop |
-| `CPV-v1.1.1.apk` | The Android companion app |
+| `CPV-v1.1.1-complete.zip` | **Complete — app + mod** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
+| `CPV-v1.1.1.apk` | **App only** — the Android companion app |
+| `CPV-v1.1.1-import.zip` | **Mod only** — ready to import into Zomdroid |
 
 > **Requirements:** Project Zomboid Build 42 (42 / 42.20 / 42.23 builds
 > included), the **ZombieBuddy** framework enabled, and an Android phone
@@ -42,8 +43,7 @@ You need **both parts**, from the GitHub Releases page:
    closes the app. Everything else — file access, battery exemption,
    vibration tests — lives under **Settings**, so the main screen stays
    clean. The floating notification only ever shows **On** or **Off**.
-3. **Import the mod** into Zomdroid (or subscribe via the Workshop package)
-   and enable **ZombieBuddy + CPV**. Disable any older vibration mods —
+3. **Import the mod** into Zomdroid and enable **ZombieBuddy + CPV**. Disable any older vibration mods —
    never run two versions of CPV at once.
 4. Enter your world. CPV checks for the app: if it answers, your character
    says **“CPV: vibration OK”** and a test pulse confirms the connection.
@@ -161,15 +161,16 @@ use, compartilhe, construa em cima; só mantenha o crédito.
 
 ### Downloads
 
-Você precisa das **duas partes**, na página de Releases do GitHub:
+Você precisa das **duas partes** — o app e o mod — na página de Releases
+do GitHub:
 
 **https://github.com/UncleEddycoolstuffs/CPV-Controller-Phone-Vibration/releases**
 
 | Arquivo | O que é |
 |---|---|
-| `CPV-v1.1.1-import.zip` | O mod, pronto para importar no Zomdroid |
-| `CPV-v1.1.1-workshop.zip` | O mod, empacotado para a Oficina Steam |
-| `CPV-v1.1.1.apk` | O aplicativo Android companheiro |
+| `CPV-v1.1.1-complete.zip` | **Completo — app + mod** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
+| `CPV-v1.1.1.apk` | **Só o app** — o aplicativo Android companheiro |
+| `CPV-v1.1.1-import.zip` | **Só o mod** — pronto para importar no Zomdroid |
 
 > **Requisitos:** Project Zomboid Build 42 (builds 42 / 42.20 / 42.23
 > incluídas), o framework **ZombieBuddy** ativado e um celular Android
@@ -185,8 +186,7 @@ Você precisa das **duas partes**, na página de Releases do GitHub:
    app. O resto — acesso a arquivos, bateria, testes de vibração — fica
    em **Configurações**, pra tela principal ficar limpa. A notificação
    flutuante só mostra **Ligado** ou **Desligado**.
-3. **Importe o mod** no Zomdroid (ou assine pelo pacote da Oficina) e
-   ative **ZombieBuddy + CPV**. Desative mods de vibração antigos — nunca
+3. **Importe o mod** no Zomdroid e ative **ZombieBuddy + CPV**. Desative mods de vibração antigos — nunca
    rode duas versões do CPV juntas.
 4. Entre no mundo. O CPV procura o app: se ele responder, seu personagem
    fala **“CPV: vibração OK”** e um pulso de teste confirma a conexão. Se
