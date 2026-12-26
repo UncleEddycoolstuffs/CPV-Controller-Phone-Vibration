@@ -25,10 +25,10 @@ page:
 
 | File | What it is |
 |---|---|
-| `CPV-v1.2.1-complete.zip` | **Complete — app + mod + Camera Shake** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
+| `CPV-v1.2.2-complete.zip` | **Complete — app + mod + Camera Shake** in a single download, just to make downloading easier. It is **not** a Steam Workshop package: CPV is not posted on the Steam Workshop |
 | `CPV-v1.1.1.apk` | **App only** — the Android companion app |
 | `CPV-v1.1.2-import.zip` | **Mod only** — ready to import into Zomdroid |
-| `UECS-Camera-Shake-v1.7.1-import.zip` | **Camera Shake only** — complementary mod: the camera shakes together with the vibration |
+| `UECS-Camera-Shake-v1.8-import.zip` | **Camera Shake only** — complementary mod: the camera shakes together with the vibration |
 
 > **Requirements:** Project Zomboid Build 42 (42 / 42.20 / 42.23 builds
 > included), the **ZombieBuddy** framework enabled, and an Android phone
@@ -58,7 +58,7 @@ the device/game is in Portuguese, **English** otherwise.
 
 ## Camera Shake (complementary mod)
 
-**UECS - Camera Shake v1.7.1** is CPV's complementary mod: the isometric
+**UECS - Camera Shake v1.8** is CPV's complementary mod: the isometric
 camera shakes together with the vibration — a tiny millimetre micro-shake
 pulsing back and forth on light actions, growing with vibration strength;
 a long vibration shakes long. Panic trembles, near-death trembles.
@@ -195,6 +195,13 @@ Produces the mod ZIPs and the APK in `releases/`. The APK is signed with a
 local debug keystore if present (set the `CPV_KEYSTORE` environment
 variable to use your own); never commit a keystore.
 
+## What's new in v1.2.2
+
+Camera Shake v1.8: fine tuning approved by Eddy — bite shake ~15%
+weaker (0.58 → 0.49); everything else identical to the approved
+v1.7. Complete package updated (mod CPV v1.1.2 + Camera Shake v1.8,
+app unchanged v1.1.1). Requires ZombieBuddy.
+
 ## What's new in v1.2.1
 
 New Uncle Eddy thumbs-up logo on both mods' posters/icons (CPV mod
@@ -242,10 +249,10 @@ do GitHub:
 
 | Arquivo | O que é |
 |---|---|
-| `CPV-v1.2.1-complete.zip` | **Completo — app + mod + Camera Shake** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
+| `CPV-v1.2.2-complete.zip` | **Completo — app + mod + Camera Shake** num download só, só pra facilitar o download. **Não** é pacote da Oficina Steam: o CPV não é postado na Oficina |
 | `CPV-v1.1.1.apk` | **Só o app** — o aplicativo Android companheiro |
 | `CPV-v1.1.2-import.zip` | **Só o mod** — pronto para importar no Zomdroid |
-| `UECS-Camera-Shake-v1.7.1-import.zip` | **Só o Camera Shake** — mod complementar: a câmera treme junto com a vibração |
+| `UECS-Camera-Shake-v1.8-import.zip` | **Só o Camera Shake** — mod complementar: a câmera treme junto com a vibração |
 
 > **Requisitos:** Project Zomboid Build 42 (builds 42 / 42.20 / 42.23
 > incluídas), o framework **ZombieBuddy** ativado e um celular Android
@@ -397,6 +404,13 @@ Gera os ZIPs do mod e o APK em `releases/`. O APK é assinado com uma
 keystore de debug local, se houver (use a variável de ambiente
 `CPV_KEYSTORE` pra usar a sua); nunca commite uma keystore.
 
+### Novidades da v1.2.2
+
+Camera Shake v1.8: ajuste fininho aprovado pelo Eddy — tremida da
+mordida ~15% mais fraca (0.58 → 0.49); todo o resto igual à v1.7
+aprovada. Pacote completo atualizado (mod CPV v1.1.2 + Camera Shake
+v1.8, app continua v1.1.1). Requer ZombieBuddy.
+
 ### Novidades da v1.2.1
 
 Logo novo do Uncle Eddy fazendo joinha nas capas/ícones dos dois mods
@@ -420,7 +434,7 @@ Indie Stone.
 
 ### Camera Shake (mod complementar)
 
-O **UECS - Camera Shake v1.7.1** é o mod complementar do CPV: a câmera
+O **UECS - Camera Shake v1.8** é o mod complementar do CPV: a câmera
 isométrica treme junto com a vibração — micro tremidinha de milímetros
 pulsando vai e volta nas ações leves, crescendo com a força; vibração
 comprida treme comprido. Pânico treme, quase morte treme.
