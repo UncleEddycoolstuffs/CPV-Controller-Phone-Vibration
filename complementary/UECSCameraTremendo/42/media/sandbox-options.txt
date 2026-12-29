@@ -1,0 +1,129 @@
+VERSION = 1,
+
+option UECSCameraTremendo.Enabled = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_Enabled,
+}
+
+option UECSCameraTremendo.GlobalIntensity100 = {
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 50,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_GlobalIntensity100,
+}
+
+option UECSCameraTremendo.FrequencyMicro = {
+    type = integer,
+    min = 4,
+    max = 24,
+    default = 10,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_FrequencyMicro,
+}
+
+option UECSCameraTremendo.DurationMicro = {
+    type = integer,
+    min = 80,
+    max = 600,
+    default = 220,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_DurationMicro,
+}
+
+option UECSCameraTremendo.OnHit = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_OnHit,
+}
+
+option UECSCameraTremendo.OnHurt = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_OnHurt,
+}
+
+option UECSCameraTremendo.Vibrate = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_Vibrate,
+}
+
+option UECSCameraTremendo.VibrateIntensity = {
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 20,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_VibrateIntensity,
+}
+
+option UECSCameraTremendo.TestOnStart = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_TestOnStart,
+}
+
+
+option UECSCameraTremendo.FollowVibration = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_FollowVibration,
+}
+
+option UECSCameraTremendo.PanicShake = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_PanicShake,
+}
+
+option UECSCameraTremendo.DyingShake = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_DyingShake,
+}
+
+option UECSCameraTremendo.ShowIndicator = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_ShowIndicator,
+}
+
+option UECSCameraTremendo.StateBite = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_StateBite,
+}
+
+option UECSCameraTremendo.StatePanic = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_StatePanic,
+}
+
+option UECSCameraTremendo.StateScare = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_StateScare,
+}
+
+option UECSCameraTremendo.StateDying = {
+    type = boolean,
+    default = true,
+    page = UECSCameraTremendo,
+    translation = UECSCameraTremendo_StateDying,
+}

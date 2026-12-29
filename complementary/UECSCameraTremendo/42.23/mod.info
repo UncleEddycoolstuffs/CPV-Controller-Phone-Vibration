@@ -1,0 +1,12 @@
+name=UECS - Camera Shake
+id=UECSCameraTremendo
+description=Complementary mod for CPV - Controller & Phone Vibration: the isometric camera shakes up-and-down together with the vibration, same pulse designs in sync (bite pulses until treated, panic, scare fading away, dying pulses closer and stronger). Options in pause > Options > Mods: Enable camera shake (tremedeira), intensity 0-100, smooth vertical frequency, duration, states and per-case toggles, applied live. Little green screen indicator right of centre on start. Requires ZombieBuddy. Uncle Eddy Cool Stuffs (UECS).
+poster=poster.png
+icon=icon.png
+author=Uncle Eddy Cool Stuffs (UECS)
+versionMin=42.0
+modversion=1.13
+require=\ZombieBuddy
+javaJarFile=media/java/UECSCamera.jar
+javaPkgName=com.uecs.camera
+ZBVersionMin=2.3.4
